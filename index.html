@@ -1,10 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Intel: Sustainability Through the Ages</title>
   <link rel="stylesheet" href="style.css" />
+  <!-- Bootstrap CSS for LTR (Left-to-Right) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" id="bootstrap-css">
+  <!-- Bootstrap RTL CSS (commented out, uncomment to enable RTL) -->
+  <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.rtl.min.css" rel="stylesheet" integrity="sha384-dpuaG1suU0eT09tx5plTaGMLBsfDLzUCCUXOY2j/LSvXYuG6Bqs43ALlhIqAJVRb" crossorigin="anonymous" id="bootstrap-rtl-css"> -->
 </head>
 <body>
 
@@ -12,7 +16,7 @@
   <header>
     <div>
       <!-- Ask Copilot to teach you about `.svg`. 🙂 You'll need to resize the logo with CSS. -->
-      <img src="img/intel-header-logo.svg" alt="Intel Logo" />
+      <img src="img/intel-header-logo.svg" alt="Intel Corporation Logo - Leading technology innovation" />
       <!-- Main Heading -->
       <h1>
         Sustainability Through the Ages
@@ -140,6 +144,568 @@
     </div>
     </section>
   </div>
-  <p>Scroll to view timeline | Hover over cards to learn more!</p>
+  <!-- Centered timeline instruction with Intel-like font -->
+  <p style="text-align: center; font-family: 'Segoe UI', 'Arial', sans-serif; font-weight: 500;">
+    Scroll to view timeline | Hover over cards to learn more!
+  </p>
+
+  <!-- Three-Column Section using Bootstrap Grid -->
+  <section class="container my-5">
+    <!-- Section Heading -->
+    <div class="row">
+      <div class="col-12 text-center mb-4">
+        <h2>Our Sustainability Focus Areas</h2>
+        <p class="lead">Intel's commitment to a sustainable future spans multiple key areas</p>
+      </div>
+    </div>
+
+    <!-- Three-Column Grid -->
+    <div class="row g-4">
+      <!-- Column 1: Climate Action -->
+      <div class="col-lg-4 col-md-6 col-12">
+        <div class="card h-100 no-border">
+          <div class="card-body text-center">
+            <h3 class="card-title">
+              <img src="img/co2.png" alt="Carbon dioxide molecule icon representing climate action" class="section-logo" />
+              Climate Action
+            </h3>
+            <p class="card-text">
+              Achieving net-zero emissions by 2040 through renewable energy, 
+              energy efficiency improvements, and innovative manufacturing processes.
+            </p>
+            <!-- Learn More button -->
+            <button class="learn-more-btn" data-bs-toggle="modal" data-bs-target="#climateModal">Learn More</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Column 2: Water Stewardship -->
+      <div class="col-lg-4 col-md-6 col-12">
+        <div class="card h-100 no-border">
+          <div class="card-body text-center">
+            <h3 class="card-title">
+              <img src="img/waterDrop.png" alt="Water drop icon representing water conservation" class="section-logo" />
+              Water Stewardship
+            </h3>
+            <p class="card-text">
+              Conserving water resources through advanced recycling systems 
+              and sustainable water management practices across all facilities.
+            </p>
+            <!-- Learn More button -->
+            <button class="learn-more-btn" data-bs-toggle="modal" data-bs-target="#waterModal">Learn More</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Column 3: Circular Economy -->
+      <div class="col-lg-4 col-md-12 col-12">
+        <div class="card h-100 no-border">
+          <div class="card-body text-center">
+            <h3 class="card-title">
+              <img src="img/recycle.png" alt="Recycling symbol icon representing circular economy" class="section-logo" />
+              Circular Economy
+            </h3>
+            <p class="card-text">
+              Minimizing waste through recycling programs, sustainable packaging, 
+              and designing products for longer lifecycles and easier recycling.
+            </p>
+            <!-- Learn More button -->
+            <button class="learn-more-btn" data-bs-toggle="modal" data-bs-target="#circularModal">Learn More</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter Subscription Form Section -->
+  <section class="container my-5">
+    <!-- Section Heading -->
+    <div class="row">
+      <div class="col-12 text-center mb-4">
+        <h2>Stay Updated on Intel's Sustainability Journey</h2>
+        <p class="lead">Subscribe to our newsletter for the latest updates on our environmental initiatives</p>
+      </div>
+    </div>
+
+    <!-- Subscription Form -->
+    <div class="row justify-content-center">
+      <div class="col-lg-6 col-md-8 col-12">
+        <div class="card newsletter-card">
+          <div class="card-body p-4">
+            <!-- Form starts here -->
+            <form class="newsletter-form" role="form" aria-labelledby="newsletter-heading">
+              <!-- Email input field -->
+              <div class="mb-3">
+                <label for="email" class="form-label">Email Address *</label>
+                <input 
+                  type="email" 
+                  class="form-control" 
+                  id="email" 
+                  name="email"
+                  placeholder="Enter your email address" 
+                  required 
+                  aria-describedby="email-help"
+                >
+                <div id="email-help" class="form-text">We'll never share your email with anyone else.</div>
+              </div>
+              
+              <!-- Name input field -->
+              <div class="mb-3">
+                <label for="name" class="form-label">Full Name *</label>
+                <input 
+                  type="text" 
+                  class="form-control" 
+                  id="name" 
+                  name="name"
+                  placeholder="Enter your full name" 
+                  required
+                  aria-describedby="name-help"
+                >
+                <div id="name-help" class="form-text">Your name will be used for personalized newsletter content.</div>
+              </div>
+              
+              <!-- Interest checkboxes -->
+              <fieldset class="mb-3">
+                <legend class="form-label">Newsletter Interests (Optional)</legend>
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" value="climate" id="climate" name="interests">
+                  <label class="form-check-label" for="climate">
+                    Climate Action & Net-Zero Goals
+                  </label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" value="water" id="water" name="interests">
+                  <label class="form-check-label" for="water">
+                    Water Stewardship Programs
+                  </label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" value="circular" id="circular" name="interests">
+                  <label class="form-check-label" for="circular">
+                    Circular Economy Initiatives
+                  </label>
+                </div>
+              </fieldset>
+              
+              <!-- Submit button -->
+              <div class="d-grid">
+                <button type="submit" class="btn subscribe-btn" aria-describedby="submit-help">
+                  Subscribe to Newsletter
+                </button>
+                <div id="submit-help" class="form-text text-center mt-2">
+                  By subscribing, you agree to receive periodic updates about Intel's sustainability initiatives.
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bootstrap Modals for Learn More Information -->
+  
+  <!-- Climate Action Modal -->
+  <div class="modal fade" id="climateModal" tabindex="-1" aria-labelledby="climateModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <!-- Modal Header -->
+        <div class="modal-header">
+          <h5 class="modal-title" id="climateModalLabel">
+            <img src="img/co2.png" alt="Climate Action Icon" class="modal-icon me-2" />
+            Climate Action Details
+          </h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <!-- Modal Body -->
+        <div class="modal-body">
+          <h6>Our Net-Zero Commitment</h6>
+          <p>
+            Intel is committed to achieving net-zero greenhouse gas emissions across our global operations by 2040. 
+            This ambitious goal represents our dedication to environmental stewardship and climate leadership.
+          </p>
+          
+          <h6>Key Initiatives:</h6>
+          <ul>
+            <li><strong>Renewable Energy:</strong> Transitioning to 100% renewable electricity across all facilities</li>
+            <li><strong>Energy Efficiency:</strong> Implementing advanced technologies to reduce energy consumption</li>
+            <li><strong>Green Manufacturing:</strong> Developing innovative processes that minimize environmental impact</li>
+            <li><strong>Carbon Reduction:</strong> Investing in technologies that capture and reduce carbon emissions</li>
+          </ul>
+          
+          <h6>Progress So Far:</h6>
+          <p>
+            We've already achieved 99% renewable electricity usage worldwide and reduced our carbon intensity 
+            by 75% since 2010. Our continued investments in clean technology are driving us toward our 2040 goal.
+          </p>
+        </div>
+        <!-- Modal Footer -->
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <a href="#" class="btn btn-primary">View Full Report</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Water Stewardship Modal -->
+  <div class="modal fade" id="waterModal" tabindex="-1" aria-labelledby="waterModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <!-- Modal Header -->
+        <div class="modal-header">
+          <h5 class="modal-title" id="waterModalLabel">
+            <img src="img/waterDrop.png" alt="Water Stewardship Icon" class="modal-icon me-2" />
+            Water Stewardship Details
+          </h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <!-- Modal Body -->
+        <div class="modal-body">
+          <h6>Protecting Our Most Precious Resource</h6>
+          <p>
+            Water is essential to our operations and the communities where we work. Intel is committed to 
+            responsible water stewardship through conservation, recycling, and restoration efforts.
+          </p>
+          
+          <h6>Water Conservation Strategies:</h6>
+          <ul>
+            <li><strong>Advanced Recycling:</strong> Implementing cutting-edge water recycling systems</li>
+            <li><strong>Efficient Usage:</strong> Optimizing manufacturing processes to minimize water consumption</li>
+            <li><strong>Quality Protection:</strong> Ensuring all discharged water meets or exceeds standards</li>
+            <li><strong>Community Restoration:</strong> Supporting local watershed restoration projects</li>
+          </ul>
+          
+          <h6>Water Goals:</h6>
+          <p>
+            By 2030, we aim to achieve 100% water recycling and restore more water than we consume in 
+            water-stressed locations. We're also working to improve water quality in local communities.
+          </p>
+        </div>
+        <!-- Modal Footer -->
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <a href="#" class="btn btn-primary">Learn About Water Programs</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Circular Economy Modal -->
+  <div class="modal fade" id="circularModal" tabindex="-1" aria-labelledby="circularModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <!-- Modal Header -->
+        <div class="modal-header">
+          <h5 class="modal-title" id="circularModalLabel">
+            <img src="img/recycle.png" alt="Circular Economy Icon" class="modal-icon me-2" />
+            Circular Economy Details
+          </h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <!-- Modal Body -->
+        <div class="modal-body">
+          <h6>Designing for a Sustainable Future</h6>
+          <p>
+            Intel embraces circular economy principles to minimize waste, extend product lifecycles, 
+            and create value from materials that would otherwise be discarded.
+          </p>
+          
+          <h6>Circular Economy Approaches:</h6>
+          <ul>
+            <li><strong>Sustainable Design:</strong> Creating products designed for longevity and recyclability</li>
+            <li><strong>Material Recovery:</strong> Recovering and reusing valuable materials from manufacturing</li>
+            <li><strong>Packaging Innovation:</strong> Developing sustainable packaging solutions</li>
+            <li><strong>Partnership Programs:</strong> Collaborating with suppliers on circular practices</li>
+          </ul>
+          
+          <h6>Waste Reduction Goals:</h6>
+          <p>
+            We're committed to achieving zero waste to landfill across our operations and ensuring 
+            95% of our packaging is recyclable by 2030. Our circular approach reduces environmental 
+            impact while creating economic value.
+          </p>
+        </div>
+        <!-- Modal Footer -->
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <a href="#" class="btn btn-primary">Explore Circular Programs</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer Section -->
+  <footer class="footer bg-dark text-light py-4 mt-5">
+    <div class="container">
+      <!-- Footer content row -->
+      <div class="row">
+        <!-- Company info column -->
+        <div class="col-lg-6 col-md-12 mb-3">
+          <h5>Intel Corporation</h5>
+          <p class="mb-2">
+            Leading the future of technology while building a sustainable world for generations to come.
+          </p>
+          <p class="mb-0">
+            <small>&copy; 2024 Intel Corporation. All rights reserved.</small>
+          </p>
+        </div>
+        
+        <!-- Navigation links column -->
+        <div class="col-lg-6 col-md-12">
+          <h5>Quick Links</h5>
+          <div class="row">
+            <!-- First column of links -->
+            <div class="col-sm-6">
+              <ul class="list-unstyled">
+                <li><a href="#" class="footer-link">Privacy Policy</a></li>
+                <li><a href="#" class="footer-link">Terms of Use</a></li>
+                <li><a href="#" class="footer-link">Contact Us</a></li>
+              </ul>
+            </div>
+            <!-- Second column of links -->
+            <div class="col-sm-6">
+              <ul class="list-unstyled">
+                <li><a href="#" class="footer-link">Sustainability Report</a></li>
+                <li><a href="#" class="footer-link">Environmental Goals</a></li>
+                <li><a href="#" class="footer-link">Careers</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  
+  <!-- Automatic RTL Language Detection Script -->
+  <script>
+    // Enhanced RTL language codes including dialects and variations
+    const rtlLanguages = [
+      'ar', 'ar-SA', 'ar-EG', 'ar-MA', 'ar-TN', 'ar-DZ', 'ar-LB', 'ar-SY', 'ar-IQ', 'ar-JO', 'ar-KW', 'ar-BH', 'ar-QA', 'ar-AE', 'ar-OM', 'ar-YE',
+      'he', 'he-IL',
+      'fa', 'fa-IR', 'fa-AF',
+      'ur', 'ur-PK', 'ur-IN',
+      'ps', 'ps-AF',
+      'sd', 'sd-PK',
+      'ku', 'ku-TR', 'ku-IQ',
+      'dv', 'dv-MV',
+      'yi', 'yi-US'
+    ];
+    
+    let currentDirection = 'ltr';
+    let observer;
+    
+    // Function to detect if a language code is RTL
+    function isRTLLanguage(lang) {
+      if (!lang) return false;
+      const langCode = lang.toLowerCase().substring(0, 2);
+      const fullLangCode = lang.toLowerCase();
+      return rtlLanguages.includes(langCode) || rtlLanguages.includes(fullLangCode);
+    }
+    
+    // Function to detect current page language from various sources
+    function detectCurrentLanguage() {
+      // Check Google Translate widget language
+      const gtSelect = document.querySelector('.goog-te-combo');
+      if (gtSelect && gtSelect.value && gtSelect.value !== 'en') {
+        return gtSelect.value;
+      }
+      
+      // Check HTML lang attribute (might be changed by translation tools)
+      const htmlLang = document.documentElement.getAttribute('lang');
+      if (htmlLang && htmlLang !== 'en') {
+        return htmlLang;
+      }
+      
+      // Check for translation indicators in the page
+      const translatedElements = document.querySelectorAll('[data-lang], [lang]:not(html)');
+      for (let element of translatedElements) {
+        const lang = element.getAttribute('data-lang') || element.getAttribute('lang');
+        if (lang && lang !== 'en') {
+          return lang;
+        }
+      }
+      
+      // Check for Google Translate styling classes
+      if (document.body.classList.contains('translated-ltr') || 
+          document.body.classList.contains('translated-rtl')) {
+        const metaLang = document.querySelector('meta[name="google-translate-language"]');
+        if (metaLang) {
+          return metaLang.content;
+        }
+      }
+      
+      // Check browser language as fallback
+      return navigator.language || navigator.userLanguage || 'en';
+    }
+    
+    // Function to apply RTL layout with enhanced detection
+    function applyRTLLayout(detectedLang = 'ar') {
+      const html = document.documentElement;
+      const ltrCSS = document.getElementById('bootstrap-css');
+      
+      // Set RTL attributes
+      html.setAttribute('dir', 'rtl');
+      html.setAttribute('lang', detectedLang);
+      
+      // Create and load RTL Bootstrap CSS if not exists
+      let rtlCSS = document.getElementById('bootstrap-rtl-css');
+      if (!rtlCSS) {
+        rtlCSS = document.createElement('link');
+        rtlCSS.id = 'bootstrap-rtl-css';
+        rtlCSS.rel = 'stylesheet';
+        rtlCSS.href = 'https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.rtl.min.css';
+        rtlCSS.integrity = 'sha384-dpuaG1suU0eT09tx5plTaGMLBsfDLzUCCUXOY2j/LSvXYuG6Bqs43ALlhIqAJVRb';
+        rtlCSS.crossOrigin = 'anonymous';
+        document.head.appendChild(rtlCSS);
+      } else {
+        rtlCSS.disabled = false;
+      }
+      
+      // Disable LTR Bootstrap CSS
+      ltrCSS.disabled = true;
+      
+      // Add RTL class to body for additional styling
+      document.body.classList.add('rtl-layout');
+      document.body.classList.remove('ltr-layout');
+      
+      currentDirection = 'rtl';
+      console.log(`RTL layout applied for language: ${detectedLang}`);
+    }
+    
+    // Function to apply LTR layout
+    function applyLTRLayout(detectedLang = 'en') {
+      const html = document.documentElement;
+      const ltrCSS = document.getElementById('bootstrap-css');
+      const rtlCSS = document.getElementById('bootstrap-rtl-css');
+      
+      // Set LTR attributes
+      html.setAttribute('dir', 'ltr');
+      html.setAttribute('lang', detectedLang);
+      
+      // Enable LTR Bootstrap CSS
+      ltrCSS.disabled = false;
+      
+      // Disable RTL Bootstrap CSS if it exists
+      if (rtlCSS) {
+        rtlCSS.disabled = true;
+      }
+      
+      // Add LTR class to body for additional styling
+      document.body.classList.add('ltr-layout');
+      document.body.classList.remove('rtl-layout');
+      
+      currentDirection = 'ltr';
+      console.log(`LTR layout applied for language: ${detectedLang}`);
+    }
+    
+    // Function to check and apply appropriate layout
+    function checkAndApplyLayout() {
+      const detectedLang = detectCurrentLanguage();
+      const shouldBeRTL = isRTLLanguage(detectedLang);
+      
+      // Only change layout if direction needs to change
+      if (shouldBeRTL && currentDirection !== 'rtl') {
+        applyRTLLayout(detectedLang);
+      } else if (!shouldBeRTL && currentDirection !== 'ltr') {
+        applyLTRLayout(detectedLang);
+      }
+    }
+    
+    // Enhanced observer for DOM changes (Google Translate, dynamic content)
+    function startLanguageObserver() {
+      if (observer) observer.disconnect();
+      
+      observer = new MutationObserver((mutations) => {
+        let shouldRecheck = false;
+        
+        mutations.forEach((mutation) => {
+          // Check for attribute changes on html element
+          if (mutation.type === 'attributes' && 
+              (mutation.attributeName === 'lang' || mutation.attributeName === 'dir')) {
+            shouldRecheck = true;
+          }
+          
+          // Check for Google Translate widget changes
+          if (mutation.target.classList && 
+              (mutation.target.classList.contains('goog-te-combo') ||
+               mutation.target.classList.contains('skiptranslate'))) {
+            shouldRecheck = true;
+          }
+          
+          // Check for new elements with language attributes
+          mutation.addedNodes.forEach((node) => {
+            if (node.nodeType === 1) { // Element node
+              if (node.hasAttribute && (node.hasAttribute('lang') || node.hasAttribute('data-lang'))) {
+                shouldRecheck = true;
+              }
+              // Check for Google Translate elements
+              if (node.classList && 
+                  (node.classList.contains('goog-te-banner') || 
+                   node.classList.contains('goog-te-combo'))) {
+                shouldRecheck = true;
+              }
+            }
+          });
+        });
+        
+        if (shouldRecheck) {
+          // Delay to allow translation to complete
+          setTimeout(checkAndApplyLayout, 500);
+        }
+      });
+      
+      // Observe the entire document for changes
+      observer.observe(document, {
+        childList: true,
+        subtree: true,
+        attributes: true,
+        attributeFilter: ['lang', 'dir', 'class']
+      });
+    }
+    
+    // Event listeners for various translation triggers
+    function setupEventListeners() {
+      // Listen for Google Translate dropdown changes
+      document.addEventListener('change', (event) => {
+        if (event.target.classList.contains('goog-te-combo')) {
+          setTimeout(checkAndApplyLayout, 1000); // Longer delay for Google Translate
+        }
+      });
+      
+      // Listen for language changes via URL hash or search params
+      window.addEventListener('hashchange', checkAndApplyLayout);
+      window.addEventListener('popstate', checkAndApplyLayout);
+      
+      // Listen for custom language change events
+      document.addEventListener('languageChanged', checkAndApplyLayout);
+      
+      // Periodic check for dynamic changes
+      setInterval(checkAndApplyLayout, 3000); // Check every 3 seconds
+    }
+    
+    // Initialize when DOM is ready
+    document.addEventListener('DOMContentLoaded', function() {
+      console.log('Advanced RTL language detection initialized');
+      
+      // Initial layout application
+      checkAndApplyLayout();
+      
+      // Start monitoring for changes
+      startLanguageObserver();
+      setupEventListeners();
+      
+      // Special handling for Google Translate
+      // Wait for Google Translate to potentially load
+      setTimeout(() => {
+        checkAndApplyLayout();
+      }, 2000);
+    });
+    
+    // Expose function for manual triggering
+    window.recheckLanguageLayout = checkAndApplyLayout;
+  </script>
 </body>
 </html>

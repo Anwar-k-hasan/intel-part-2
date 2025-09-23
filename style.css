@@ -76,12 +76,12 @@ header div img {
 }
 
 
-/* General section styling - but not for timeline */
-section:not(.timeline) {
+/* General section styling - but not for timeline or bootstrap sections */
+section:not(.timeline):not(.container) {
   display: flex;
   gap: 40px;
 }
-section:not(.timeline) div {
+section:not(.timeline):not(.container) div {
   border: 3px solid rgba(116, 197, 248, 50); /* Added 'solid' style */
   border-radius: 5px;
   max-width: 700px;
@@ -233,7 +233,7 @@ section h2 {
 
 /* Enhanced heading styles with better hierarchy */
 .timeline-card h2 {
-  color: #0071c5; /* Intel blue */
+  color: #004a7c; /* Darker blue for better contrast */
   font-size: 1.8em; /* Larger for better hierarchy */
   margin: 0 0 8px 0; /* Reduced margins */
   font-weight: bold;
@@ -286,6 +286,293 @@ section h2 {
   font-size: 1.1em; /* Larger text size for better readability on hover */
 }
 
+/* Styles for the new Bootstrap three-column section */
+/* Remove borders from the sustainability focus cards */
+.card.no-border {
+  border: none; /* Remove the blue border */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); /* Add subtle shadow instead */
+  background-color: white; /* Clean white background */
+}
+
+/* Make card body use flexbox to push button to bottom */
+.card.no-border .card-body {
+  display: flex; /* Use flexbox layout */
+  flex-direction: column; /* Stack items vertically */
+  height: 100%; /* Take full height of card */
+}
+
+/* Style the small logos next to section titles */
+.section-logo {
+  width: 30px; /* Small logo size */
+  height: auto; /* Keep proportions */
+  margin-right: 10px; /* Space between logo and text */
+  vertical-align: middle; /* Align with text */
+}
+
+/* Style the card titles with inline logos */
+.card-title {
+  display: flex; /* Use flexbox for logo and text alignment */
+  align-items: center; /* Center items vertically */
+  justify-content: center; /* Center the content horizontally */
+  font-size: 1.3em; /* Make titles slightly larger */
+  color: #333; /* Dark gray color instead of blue */
+  margin-bottom: 15px; /* Space below title */
+}
+
+/* Style the card text */
+.card-text {
+  color: #333; /* Dark gray text for readability */
+  line-height: 1.6; /* Better line spacing */
+}
+
+/* Add hover effect to the new cards */
+.card.no-border:hover {
+  transform: translateY(-5px); /* Lift effect on hover */
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15); /* Gray shadow on hover instead of blue */
+  transition: all 0.3s ease; /* Smooth transition */
+}
+
+/* Style the Learn More buttons */
+.learn-more-btn {
+  background-color: #f8f9fa; /* Light gray background */
+  color: #333; /* Dark text */
+  border: 2px solid #ddd; /* Light gray border */
+  border-radius: 5px; /* Rounded corners */
+  padding: 8px 16px; /* Comfortable padding */
+  font-size: 0.9em; /* Slightly smaller text */
+  font-weight: 500; /* Medium font weight */
+  cursor: pointer; /* Show it's clickable */
+  transition: all 0.3s ease; /* Smooth transitions */
+  margin-top: auto; /* Push button to bottom of card */
+}
+
+/* Hover effect for Learn More buttons */
+.learn-more-btn:hover {
+  background-color: #e9ecef; /* Slightly darker gray on hover */
+  border-color: #adb5bd; /* Darker border on hover */
+  transform: translateY(-2px); /* Small lift effect */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); /* Add shadow on hover */
+}
+
+/* Newsletter subscription form styling */
+.newsletter-card {
+  border: none; /* Remove default border */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Add subtle shadow */
+  border-radius: 8px; /* Rounded corners */
+}
+
+/* Style the newsletter form */
+.newsletter-form {
+  font-family: 'Arial', sans-serif; /* Match site font */
+}
+
+/* Style form labels */
+.newsletter-form .form-label {
+  color: #333; /* Dark gray text */
+  font-weight: 500; /* Medium weight */
+  margin-bottom: 5px; /* Space below label */
+}
+
+/* Style form input fields */
+.newsletter-form .form-control {
+  border: 2px solid #ddd; /* Light gray border */
+  border-radius: 5px; /* Rounded corners */
+  padding: 10px 12px; /* Comfortable padding */
+  font-size: 1em; /* Normal text size */
+  transition: border-color 0.3s ease; /* Smooth border transition */
+}
+
+/* Input focus effect */
+.newsletter-form .form-control:focus {
+  border-color: #0071c5; /* Intel blue border on focus */
+  box-shadow: 0 0 0 0.2rem rgba(0, 113, 197, 0.25); /* Intel blue glow */
+}
+
+/* Style checkboxes */
+.newsletter-form .form-check {
+  margin-bottom: 8px; /* Space between checkboxes */
+}
+
+.newsletter-form .form-check-input {
+  margin-top: 3px; /* Align with text */
+}
+
+/* Style the subscribe button */
+.subscribe-btn {
+  background-color: #0071c5; /* Intel blue background */
+  color: white; /* White text */
+  border: 2px solid #0071c5; /* Intel blue border */
+  border-radius: 5px; /* Rounded corners */
+  padding: 12px 24px; /* Comfortable padding */
+  font-size: 1.1em; /* Slightly larger text */
+  font-weight: 600; /* Bold text */
+  transition: all 0.3s ease; /* Smooth transitions */
+}
+
+/* Subscribe button hover effect */
+.subscribe-btn:hover {
+  background-color: #005a9e; /* Darker Intel blue */
+  border-color: #005a9e; /* Darker border */
+  transform: translateY(-3px); /* Larger lift effect */
+  box-shadow: 0 6px 16px rgba(0, 113, 197, 0.3); /* Intel blue shadow */
+}
+
+/* Footer styling */
+.footer {
+  background-color: #343a40; /* Dark gray background */
+  color: #f8f9fa; /* Light text color */
+  padding: 40px 0; /* Vertical padding */
+  margin-top: 50px; /* Space above footer */
+}
+
+/* Footer headings */
+.footer h5 {
+  color: #ffffff; /* White headings */
+  font-weight: 600; /* Bold text */
+  margin-bottom: 15px; /* Space below heading */
+}
+
+/* Footer paragraph text */
+.footer p {
+  color: #ced4da; /* Lighter gray for better contrast */
+  line-height: 1.6; /* Better line spacing */
+}
+
+/* Footer links styling */
+.footer-link {
+  color: #ced4da; /* Better contrast for accessibility */
+  text-decoration: none; /* Remove underline */
+  font-size: 0.9em; /* Slightly smaller text */
+  display: inline-block; /* For hover effects */
+  margin-bottom: 5px; /* Space between links */
+  transition: color 0.3s ease; /* Smooth color transition */
+}
+
+/* Footer link hover effect */
+.footer-link:hover {
+  color: #ffffff; /* White on hover */
+  text-decoration: none; /* Keep no underline */
+}
+
+/* Footer list styling */
+.footer ul {
+  padding-left: 0; /* Remove default padding */
+}
+
+.footer li {
+  margin-bottom: 8px; /* Space between list items */
+}
+
+/* Bootstrap Modal Styling */
+/* Style the modal headers */
+.modal-header {
+  background: linear-gradient(135deg, #0071c5 0%, #00aaff 100%); /* Intel blue gradient */
+  color: white; /* White text */
+  border-bottom: none; /* Remove default border */
+}
+
+.modal-title {
+  font-weight: 600; /* Bold title */
+  display: flex; /* Flexbox for icon alignment */
+  align-items: center; /* Center items vertically */
+}
+
+/* Style the modal icons */
+.modal-icon {
+  width: 24px; /* Small icon size */
+  height: auto; /* Keep proportions */
+  filter: invert(1); /* Make icons white */
+}
+
+/* Style the close button */
+.modal-header .btn-close {
+  filter: invert(1); /* White close button */
+  opacity: 0.8; /* Slightly transparent */
+}
+
+.modal-header .btn-close:hover {
+  opacity: 1; /* Full opacity on hover */
+}
+
+/* Style the modal body */
+.modal-body {
+  padding: 30px; /* More generous padding */
+  line-height: 1.6; /* Better line spacing */
+}
+
+.modal-body h6 {
+  color: #0071c5; /* Intel blue for subheadings */
+  font-weight: 600; /* Bold subheadings */
+  margin-top: 20px; /* Space above subheadings */
+  margin-bottom: 10px; /* Space below subheadings */
+}
+
+.modal-body p {
+  color: #333; /* Dark gray text */
+  margin-bottom: 15px; /* Space below paragraphs */
+}
+
+.modal-body ul {
+  margin-bottom: 20px; /* Space below lists */
+}
+
+.modal-body li {
+  margin-bottom: 8px; /* Space between list items */
+  color: #333; /* Dark gray text */
+}
+
+.modal-body strong {
+  color: #0071c5; /* Intel blue for emphasis */
+}
+
+/* Style the modal footer */
+.modal-footer {
+  border-top: 1px solid #e3f2fd; /* Light blue border */
+  padding: 20px 30px; /* Generous padding */
+}
+
+.modal-footer .btn-primary {
+  background-color: #0071c5; /* Intel blue background */
+  border-color: #0071c5; /* Intel blue border */
+}
+
+.modal-footer .btn-primary:hover {
+  background-color: #005a9e; /* Darker Intel blue on hover */
+  border-color: #005a9e; /* Darker border on hover */
+}
+
+/* Make modals responsive */
+@media (max-width: 768px) {
+  .modal-dialog {
+    margin: 10px; /* Smaller margin on mobile */
+  }
+  
+  .modal-body {
+    padding: 20px; /* Less padding on mobile */
+  }
+  
+  .modal-footer {
+    padding: 15px 20px; /* Less padding on mobile */
+  }
+}
+
+/* RTL support for modals */
+[dir="rtl"] .modal-title {
+  flex-direction: row-reverse; /* Reverse icon and text order */
+}
+
+[dir="rtl"] .modal-icon {
+  margin-left: 0; /* Remove left margin */
+  margin-right: 8px; /* Add right margin instead */
+}
+
+[dir="rtl"] .modal-body {
+  text-align: right; /* Right-align text in RTL */
+}
+
+[dir="rtl"] .modal-footer {
+  text-align: left; /* Keep buttons on left in RTL */
+}
 @media (max-width: 480px) {
   /* Responsive header for mobile */
   header h1 {
@@ -327,4 +614,220 @@ section h2 {
   .timeline-card {
     margin: 10px auto; /* Center cards horizontally */
   }
+}
+
+/* Accessibility improvements */
+/* Ensure focus indicators are visible for keyboard navigation */
+.learn-more-btn:focus,
+.subscribe-btn:focus,
+.footer-link:focus,
+.newsletter-form .form-control:focus,
+.newsletter-form .form-check-input:focus {
+  outline: 3px solid #005a9e; /* High contrast focus outline */
+  outline-offset: 2px; /* Space between element and outline */
+}
+
+/* Improve contrast for form help text */
+.newsletter-form .form-text {
+  color: #6c757d; /* Better contrast for help text */
+  font-size: 0.875em; /* Slightly smaller but still readable */
+}
+
+/* Ensure timeline card years have good contrast */
+.timeline-card h2 {
+  color: #004a7c; /* Darker blue for better contrast */
+  font-size: 1.8em; /* Larger for better hierarchy */
+  margin: 0 0 8px 0; /* Reduced margins */
+  font-weight: bold;
+  text-align: center; /* Center the year */
+}
+
+/* Make sure buttons have minimum touch target size (44px) */
+.learn-more-btn,
+.subscribe-btn {
+  min-height: 44px; /* Minimum touch target for accessibility */
+  min-width: 44px; /* Minimum touch target for accessibility */
+}
+
+/* Improve fieldset and legend styling for screen readers */
+.newsletter-form fieldset {
+  border: 1px solid #ddd; /* Light border for visual grouping */
+  border-radius: 5px; /* Rounded corners */
+  padding: 15px; /* Padding inside fieldset */
+  margin-bottom: 1rem; /* Space below fieldset */
+}
+
+.newsletter-form legend {
+  font-size: 1em; /* Same size as other labels */
+  font-weight: 500; /* Medium weight */
+  padding: 0 10px; /* Padding around legend text */
+  color: #333; /* Dark text for contrast */
+}
+
+/* RTL and Localization Support */
+/* RTL-specific styles */
+[dir="rtl"] {
+  direction: rtl; /* Set text direction to right-to-left */
+  text-align: right; /* Align text to the right */
+}
+
+/* RTL adjustments for the timeline */
+[dir="rtl"] .timeline {
+  direction: ltr; /* Keep timeline horizontal scroll left-to-right */
+}
+
+/* Enhanced RTL/LTR layout classes for better control */
+.rtl-layout {
+  direction: rtl; /* Ensure RTL direction */
+}
+
+.ltr-layout {
+  direction: ltr; /* Ensure LTR direction */
+}
+
+/* Smooth transitions for layout changes */
+body {
+  transition: direction 0.3s ease; /* Smooth direction changes */
+}
+
+/* Enhanced RTL support for dynamic language changes */
+.rtl-layout .card-title {
+  flex-direction: row-reverse; /* Reverse logo and text order */
+}
+
+.rtl-layout .section-logo {
+  margin-right: 0; /* Remove right margin */
+  margin-left: 10px; /* Add left margin instead */
+}
+
+/* Critical Bootstrap Grid RTL Fixes */
+/* Prevent Bootstrap columns from stacking in RTL mode */
+
+/* Keep Bootstrap grid structure intact in RTL */
+[dir="rtl"] .container,
+[dir="rtl"] .container-fluid {
+  direction: ltr; /* Maintain LTR for grid structure */
+}
+
+[dir="rtl"] .row {
+  direction: ltr; /* Keep row structure LTR to maintain columns */
+}
+
+/* Apply RTL to column content only, not the column structure */
+[dir="rtl"] .col-lg-4,
+[dir="rtl"] .col-md-6,
+[dir="rtl"] .col-md-8,
+[dir="rtl"] .col-md-12,
+[dir="rtl"] .col-12 {
+  direction: rtl; /* RTL for content inside columns */
+}
+
+/* Ensure card content flows RTL */
+[dir="rtl"] .card {
+  direction: rtl; /* RTL for card content */
+  text-align: right; /* Right-align text in cards */
+}
+
+[dir="rtl"] .card-body {
+  direction: rtl; /* RTL for card body */
+  text-align: right; /* Right-align card body text */
+}
+
+/* Fix card titles with logos in RTL */
+[dir="rtl"] .card-title {
+  flex-direction: row-reverse; /* Reverse logo and text order */
+}
+
+[dir="rtl"] .section-logo {
+  margin-right: 0; /* Remove right margin */
+  margin-left: 10px; /* Add left margin instead */
+}
+
+/* Keep buttons properly positioned in RTL */
+[dir="rtl"] .learn-more-btn {
+  text-align: center; /* Center button text */
+}
+
+/* Ensure section headings are right-aligned in RTL */
+[dir="rtl"] .text-center {
+  text-align: right !important; /* Override Bootstrap center alignment */
+}
+
+/* Keep newsletter form centered properly */
+[dir="rtl"] .justify-content-center {
+  direction: ltr; /* Keep centering logic working */
+}
+
+[dir="rtl"] .justify-content-center > * {
+  direction: rtl; /* Apply RTL to centered content */
+}
+
+/* Maintain proper column order in RTL (optional visual enhancement) */
+[dir="rtl"] .row.g-4 > .col-lg-4:nth-child(1) {
+  order: 3; /* First column becomes last in RTL */
+}
+
+[dir="rtl"] .row.g-4 > .col-lg-4:nth-child(3) {
+  order: 1; /* Last column becomes first in RTL */
+}
+
+/* Google Translate compatibility */
+.goog-te-banner-frame {
+  z-index: 1000; /* Ensure translate banner is visible */
+}
+
+/* Hide Google Translate elements that might interfere with layout */
+.goog-te-gadget {
+  font-family: arial; /* Maintain consistent font */
+}
+
+/* Prevent layout shifts during translation */
+.translated-ltr,
+.translated-rtl {
+  transition: all 0.3s ease; /* Smooth translation transitions */
+}
+
+/* Support for browser-specific RTL detection */
+html[dir="rtl"] body {
+  direction: rtl; /* Browser-level RTL support */
+}
+
+html[dir="ltr"] body {
+  direction: ltr; /* Browser-level LTR support */
+}
+
+/* Language-specific font improvements */
+[lang^="ar"] {
+  font-family: 'Segoe UI', 'Tahoma', 'Arial Unicode MS', sans-serif; /* Better Arabic font support */
+}
+
+[lang^="he"] {
+  font-family: 'Segoe UI', 'Tahoma', 'Arial Unicode MS', sans-serif; /* Better Hebrew font support */
+}
+
+[lang^="fa"] {
+  font-family: 'Segoe UI', 'Tahoma', 'Arial Unicode MS', sans-serif; /* Better Persian font support */
+}
+
+/* Loading indicator for language changes */
+.language-switching {
+  opacity: 0.7; /* Slight fade during language change */
+  transition: opacity 0.3s ease; /* Smooth opacity transition */
+}
+
+/* Accessibility improvements for dynamic language changes */
+[dir="rtl"] .timeline-card {
+  text-align: right; /* Right-align card content in RTL */
+}
+
+[dir="ltr"] .timeline-card {
+  text-align: left; /* Left-align card content in LTR */
+}
+
+/* Ensure consistent spacing regardless of direction */
+[dir="rtl"] .timeline-card h2,
+[dir="rtl"] .timeline-card h3,
+[dir="ltr"] .timeline-card h2,
+[dir="ltr"] .timeline-card h3 {
+  text-align: center; /* Keep headings centered */
 }
